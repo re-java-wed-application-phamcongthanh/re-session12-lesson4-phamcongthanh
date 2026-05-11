@@ -1,0 +1,18 @@
+Theo em, Spring Boot đã được cấu hình sẵn rất nhiều thông số mặc định để giúp lập trình viên có thể chạy ứng dụng nhanh mà không cần cấu hình quá nhiều.
+
+Ví dụ:
+port mặc định là 8080
+context path mặc định là /
+server mặc định là Tomcat
+logging mặc định đã được bật
+
+Các cấu hình này được Spring Boot quản lý thông qua cơ chế Auto Configuration và hệ thống Default Properties.
+Khi cần thay đổi, lập trình viên chỉ cần ghi đè cấu hình trong file:
+application.properties
+mà không cần sửa code Java.
+
+Theo em, điều này giúp:
+dễ tùy chỉnh hệ thống
+dễ triển khai nhiều môi trường
+giảm cấu hình thủ công
+tiết kiệm thời gian phát triển
